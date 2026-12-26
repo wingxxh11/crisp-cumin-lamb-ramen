@@ -1,3 +1,9 @@
+[![make.fun](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636)
+
+[![rank](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636/wingxxh11/crisp-cumin-lamb-ramen/rank.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636/leaderboard)
+
+[![reward](https://make.fun/badge/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636/wingxxh11/crisp-cumin-lamb-ramen/reward.svg)](https://make.fun/bounty/u-zbgdsb-one-line-recipe-for-the-perfect-bowl-of-ramen-1a64c636)
+
 # Crisp Cumin Lamb, Vinegar Finish
 
 This is a one-line ramen recipe entry. Running `python3 main.py` writes a single recipe line plus a trailing newline to /output/entry.txt, creating /output if needed. The file is UTF-8 encoded and contains exactly one line describing the whole bowl.
